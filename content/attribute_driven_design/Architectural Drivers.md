@@ -74,7 +74,16 @@ These requirements are usually not specified explicitly in traditional requireme
 These result from analysis activities, such as a design review (see Section 8.6), so they may not be present initially. For instance, an architectural evaluation may uncover a risk that requires some changes to be performed in the current design.
 
 ## Constraints
-You need to catalog the constraints on development as part of the architectural design process. These constraints may take the form of mandated technologies, other systems with which your system needs to interoperate or integrate, laws and standards that must be complied with, the abilities and availability of your developers, deadlines that are non-negotiable, backward compatibility with older versions of systems, and so on. An example of a technical constraint is the use of open source technologies, whereas a nontechnical constraint is that the system must obey the Sarbanes-Oxley Act or that it must be delivered by December 15. A constraint is a decision over which you have little or no control as an architect. Your job is, as we mentioned in Chapter 1, to satisfice: to design the best system that you can, despite the constraints you face. Sometimes you might be able to argue for loosening a constraint, but in most cases you have no choice but to design around the constraints
+A constraint is a decision over which you have little or no control as an architect. The job is to design the best system that is possible, despite the constraints you face. Sometimes you might be able to argue for loosening a constraint, but in most cases you have no choice but to design around the constraints.
+### Technical constraints
+- Use only open source technology
+- Technology needs to allow commercial use
+- mandated technologies
+- other systems with which your system needs to interoperate or integrate
+### Non-technical constraint
+- laws and standards that must be complied with
+- the abilities and availability of your developers
+- deadlines that are non-negotiable
 
 ---
 
