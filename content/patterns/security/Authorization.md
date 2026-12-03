@@ -32,7 +32,7 @@ This can suit a small application with a limited policy surface. Centralize chec
 > **Fail Open**: A system that fails open defaults to an operational or open state in the event of a failure [^3]. It is typically used where **availability is more critical than security**.
 > **Fail Closed**: Conversely, a system that fails closed defaults to a closed or secure state[^3]. It is essential in scenarios where **security is paramount**.
 
-![[Pasted image 20261128121655.png]]
+![[service-level_application-code_authorization.png]]
 
 
 | Quality Attribute               | Priority | Explanation                                                                            |
@@ -42,11 +42,11 @@ This can suit a small application with a limited policy surface. Centralize chec
 - Internal requirement: The system shall be a small application 
 - Specific concern: The system shall have a limited policy surface
 
-### Policies in Application Code
+### Separately Managed Policies
 
 The service remains the PEP but asks a PDP to evaluate policies managed independently of business code. The PDP may be embedded, local, or remote; central policy ownership does not require a single central runtime.
 
-![[Pasted image 20261128121924.png]]
+![[service-level_separately-managed_authorization.png]]
 
 Use this separation when several services need consistent rules and a shared review process. Supply authenticated subject context and authoritative resource attributes, enforce the returned decision before accessing the resource, and deny the operation if no valid decision is available. See [Policy and Data Distribution](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Policy_And_Data_Distribution_Cheat_Sheet.html) for keeping inputs current and [Decisions and Output Handling](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Decisions_And_Output_Handling_Cheat_Sheet.html) for enforcing results.
 
