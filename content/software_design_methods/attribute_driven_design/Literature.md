@@ -1,0 +1,4 @@
+- ADD 3.0: [SATURN 2015: Rethinking Drivers + Decisions in the Design Process by Kazman and Cervantes](https://www.youtube.com/watch?v=d_gRoI3oHag)
+- ADD + AI: [An LLM-assisted approach to designing software architectures using ADD](https://arxiv.org/abs/2506.22688)
+- [Software Architecture in Practice (3rd)](https://github.com/divyshri/MCA-4th-Sem/blob/master/Software%20Architecture%20in%20Practice%20(3rd).pdf)
+- ADD 3.0: Designing Software Architectures: A Practical Approach
