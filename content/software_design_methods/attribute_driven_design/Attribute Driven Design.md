@@ -1,25 +1,8 @@
-Architecture design is performed in a series of rounds across the development of
-a software project. Each design round may take place within a project increment
-such as a sprint. Within these rounds, a series of design iterations is performed.
-Perhaps the most important characteristic of the ADD method is that it provides
-detailed, step-by-step guidance on the tasks that have to be performed inside the design iterations (see Chapter 7 for a comparison with other design methods).
-When ADD appeared, it was the first method to focus specifically on quality
-attributes and their achievement through the selection of different types of
-structures and their representation through views. Another important
-contribution of ADD was that it recognized that analysis and documentation are
-an integral part of the design process. Although ADD was and is a major
-contribution in the field of software architecture, we believe that its adoption
-within the practitioner community has been limited by a number of inherent
-weaknesses, as discussed in Section 1.4.
-ADD has been used successfully for more than 15 years. The world of
-software has changed dramatically since ADD’s introduction, however, and even
-more since version 2.0 was published in 2006. For this reason, and to address the
-weaknesses of version 2.0, we have decided to create ADD 3.0. Henceforth, we
-will simply refer to this method as ADD. Figure 3.1 shows the steps and artifacts
-associated with ADD and in the following subsections we provide an overview
-of the activities in each of its steps.
+Architecture design is performed in a series of rounds across the development of a software project. Each design round may take place within a project increment such as a sprint. Within these rounds, a series of design iterations is performed. 
 
-Attribute Driven Design is described in the Book "[Designing Software Architectures: A Practical Approach](https://www.oreilly.com/library/view/designing-software-architectures/9780134390857/)" by Humberto Cervantes and Rick Kazman.
+Attribute Driven Design (ADD) method provides detailed, step-by-step guidance on the tasks that have to be performed inside the design iterations. ADD recognizes that analysis and documentation are an integral part of the design process. 
+
+Attribute Driven Design 3.0 is described in the Book "[Designing Software Architectures: A Practical Approach](https://www.oreilly.com/library/view/designing-software-architectures/9780134390857/)" by Humberto Cervantes and Rick Kazman.
 
 
 ![[add_steps.png]]
